@@ -33,7 +33,7 @@ header{display:flex;align-items:center;justify-content:space-between;padding:14p
 .logo .mark{width:34px;height:34px;border-radius:11px;background:var(--grad);display:grid;place-items:center;font-weight:800;color:#06131a;font-size:17px;box-shadow:0 2px 10px rgba(45,212,191,.22)}
 .logo .name{font-weight:800;font-size:18px;letter-spacing:.2px}
 .logo .sub{font-size:10.5px;color:var(--dim);margin-top:-2px}
-.langbtn{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:600;cursor:pointer}
+.langbtn{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:600;cursor:pointer}
 .langbtn:active{transform:scale(.96)}
 main{flex:1;padding:6px 16px 12px}
 .view{display:none;animation:fadeUp .28s ease}
@@ -52,10 +52,10 @@ h2.sec{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:upperc
 .chip.warn{color:var(--warn);border-color:rgba(251,191,36,.3)}
 .chip.good{color:var(--good);border-color:rgba(52,211,153,.3)}
 .chip.bad{color:var(--bad);border-color:rgba(248,113,113,.3)}
-.btn{display:block;width:100%;border:none;border-radius:14px;padding:14px;font-size:15px;font-weight:700;cursor:pointer;color:#06131a;background:var(--grad);box-shadow:0 3px 10px rgba(45,212,191,.16);transition:transform .12s}
+.btn{display:block;width:100%;border:none;border-radius:14px;padding:16px;font-size:16.5px;font-weight:700;cursor:pointer;color:#06131a;background:var(--grad);box-shadow:0 3px 10px rgba(45,212,191,.16);transition:transform .12s}
 .btn:active{transform:scale(.97)}
 .btn.ghost{background:var(--card2);color:var(--txt);border:1px solid var(--line);box-shadow:none}
-.btn.small{padding:9px 14px;font-size:13px;width:auto;display:inline-block;border-radius:11px}
+.btn.small{padding:12px 16px;font-size:15px;width:auto;display:inline-block;border-radius:11px}
 .btn.small.arm{background:rgba(248,113,113,.14);color:var(--bad);border-color:rgba(248,113,113,.45)}
 .btnrow{display:flex;gap:9px}
 .btnrow .btn{flex:1}
@@ -75,7 +75,7 @@ h2.sec{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:upperc
 .v.in{color:var(--good)} .v.out{color:var(--bad)}
 nav.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;z-index:40;
   display:flex;background:rgba(13,18,30,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
-nav.tabs button{flex:1;background:none;border:none;color:var(--dim2);display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0;font-size:10px;font-weight:600;cursor:pointer;border-radius:12px}
+nav.tabs button{flex:1;background:none;border:none;color:var(--dim2);display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 0;font-size:11.5px;font-weight:600;cursor:pointer;border-radius:12px}
 nav.tabs button.on{color:var(--acc1)}
 nav.tabs svg{width:21px;height:21px}
 .sheet{position:fixed;inset:0;z-index:60;display:none}
@@ -88,11 +88,11 @@ nav.tabs svg{width:21px;height:21px}
 .sheet .grab{width:40px;height:4px;border-radius:2px;background:rgba(255,255,255,.18);margin:2px auto 12px}
 .sheet h3{font-size:17px;font-weight:800;margin-bottom:12px}
 label.fl{display:block;font-size:11.5px;font-weight:700;color:var(--dim);letter-spacing:.6px;text-transform:uppercase;margin:12px 0 5px}
-input.f,select.f{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:12px 13px;color:var(--txt);font-size:16px;outline:none;font-family:inherit}
+input.f,select.f{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:13px;font-size:17px;outline:none;font-family:inherit}
 input.f:focus,select.f:focus{border-color:var(--acc1)}
 select.f{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238b93a7' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
 .seg{display:flex;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:3px;gap:3px}
-.seg button{flex:1;border:none;background:none;color:var(--dim);padding:9px 4px;border-radius:9px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+.seg button{flex:1;border:none;background:none;color:var(--dim);padding:13px 4px;border-radius:9px;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit}
 .seg button.on{background:var(--grad);color:#06131a}
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
 .srcgrid button{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--txt);border-radius:11px;padding:10px 4px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit}
@@ -101,8 +101,8 @@ select.f{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='
 .kpi .k{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
 .kpi .k .n{font-size:11px;color:var(--dim);font-weight:600}
 .kpi .k .v{font-size:16.5px;font-weight:800;margin-top:2px}
-.slider{width:100%;appearance:none;height:6px;border-radius:3px;background:rgba(255,255,255,.1);outline:none}
-.slider::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:var(--grad);cursor:pointer;border:3px solid #0b0f1a}
+.slider{width:100%;appearance:none;height:9px;border-radius:3px;background:rgba(255,255,255,.1);outline:none}
+.slider::-webkit-slider-thumb{appearance:none;width:26px;height:26px;border-radius:50%;background:var(--grad);cursor:pointer;border:3px solid #0b0f1a}
 input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 input[type=number]{-moz-appearance:textfield;appearance:textfield}
 .countdown{display:flex;gap:8px;margin-top:8px}
@@ -130,6 +130,16 @@ input[type=number]{-moz-appearance:textfield;appearance:textfield}
 [dir="rtl"] .jar .amt{margin-left:0;margin-right:auto;text-align:left}
 .demoTag{font-size:10px;letter-spacing:1px;color:#06131a;background:var(--warn);border-radius:6px;padding:2px 7px;font-weight:800}
 @media(min-width:481px){ body{padding-top:8px} }
+#langGate{position:fixed;inset:0;background:var(--bg);z-index:200;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px}
+#langGate .gtitle{font-size:15px;color:var(--dim);font-weight:600;text-align:center;line-height:2}
+#langGate .gbtns{display:flex;flex-direction:column;gap:14px;width:100%;max-width:320px}
+#langGate .gbtns button{font-size:24px;font-weight:800;padding:22px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer;font-family:inherit}
+#langGate .gbtns button:active{transform:scale(.98)}
+.seg.domgrid{flex-wrap:wrap}
+.seg.domgrid button{flex:0 0 12.6%}
+html[dir="rtl"] body{font-size:17.5px}
+html[dir="rtl"] .rowitem .t1,html[dir="rtl"] .jar .nm{font-size:15px}
+html[dir="rtl"] .expl,html[dir="rtl"] p,html[dir="rtl"] .jar .ds{line-height:2}
 </style>
 </head>
 <body>
@@ -154,6 +164,7 @@ input[type=number]{-moz-appearance:textfield;appearance:textfield}
   <nav class="tabs" id="tabs"></nav>
 </div>
 <div class="toast" id="toast"></div>
+<div id="langGate"><div class="gtitle">پہلے زبان چنیں · Choose your language</div><div class="gbtns"><button id="gUr">اردو</button><button id="gEn">English</button></div></div>
 <div class="sheet" id="sheet"><div class="veil" onclick="closeSheet()"></div><div class="panel" id="panel"></div></div>
 <script id="engine">
 /* ============ HISAAB MONEY ENGINE ============ */
@@ -161,7 +172,18 @@ var DAY=86400000, WEEK=7*DAY;
 function startOfDay(d){var x=new Date(d);x.setHours(0,0,0,0);return x;}
 function addDays(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x;}
 function iso(d){return startOfDay(d).toISOString().slice(0,10);}
-function nextPayday(paydayDow,now){var d=startOfDay(now);var diff=(paydayDow-d.getDay()+7)%7;d.setDate(d.getDate()+diff);return d;}
+function daysInMonth(y,m){return new Date(y,m+1,0).getDate();}
+function nextPaydayOf(cycle,dow,dom,now){
+  var d=startOfDay(now);
+  if(cycle==="month"){
+    var y=d.getFullYear(),m=d.getMonth();
+    var x=new Date(y,m,Math.min(dom,daysInMonth(y,m)));
+    if(x<d){m++;if(m>11){m=0;y++;}x=new Date(y,m,Math.min(dom,daysInMonth(y,m)));}
+    return x;
+  }
+  var diff=(dow-d.getDay()+7)%7;d.setDate(d.getDate()+diff);return d;
+}
+function nextPayday(paydayDow,now){return nextPaydayOf("week",paydayDow,1,now);}
 function periodIndex(t,anchor){return Math.ceil((startOfDay(t)-anchor)/WEEK);}
 function weeklyIncome(payments,paydayDow,now,nWeeks){
   var anchor=nextPayday(paydayDow,now),b={},i;
@@ -172,15 +194,28 @@ function weeklyIncome(payments,paydayDow,now,nWeeks){
   var weeks=[];for(i=1;i<=nWeeks;i++){weeks.push(b[-i]||0);}
   return {weeks:weeks,anchor:anchor};
 }
-function suggestSalary(payments,paydayDow,now,safetyPct){
-  var w=weeklyIncome(payments,paydayDow,now,8).weeks;
-  var sum=0,i;for(i=0;i<w.length;i++)sum+=w[i];
+function suggestSalary(payments,cycle,dow,dom,now,safetyPct){
+  var w,i;
+  if(cycle==="month"){
+    var anchor=nextPaydayOf("month",dow,dom,now),b={};
+    for(i=0;i<payments.length;i++){
+      var pd=new Date(payments[i].date+"T00:00:00");
+      var idx=-((anchor.getFullYear()-pd.getFullYear())*12+(anchor.getMonth()-pd.getMonth()));
+      if(idx<=-2)b[idx]=(b[idx]||0)+payments[i].amount;
+    }
+    w=[];for(i=2;i<=4;i++)w.push(b[-i]||0);
+  }else{
+    w=weeklyIncome(payments,dow,now,8).weeks;
+  }
+  var sum=0;for(i=0;i<w.length;i++)sum+=w[i];
   var avg=w.length?sum/w.length:0;
   var nonzero=0;for(i=0;i<w.length;i++)if(w[i]>0)nonzero++;
-  var salary=(nonzero>=2&&avg>0)?Math.round(avg*safetyPct/100/10)*10:0;
+  var need=cycle==="month"?1:2;
+  var salary=(nonzero>=need&&avg>0)?Math.round(avg*safetyPct/100/10)*10:0;
   var worst=w.length?Math.min.apply(null,w):0;
-  return {salary:salary,avg:Math.round(avg),worst:worst,weeks:w,enough:nonzero>=2};
+  return {salary:salary,avg:Math.round(avg),worst:worst,weeks:w,enough:nonzero>=need,cycle:cycle||"week"};
 }
+function salarySug(nd){return suggestSalary(S.payments,S.payCycle||"week",S.paydayDow,S.paydayDom||1,nd,S.safetyPct);}
 function sweep(vault,left,sweepPcts){
   var sum=sweepPcts.emergency+sweepPcts.reinvest+sweepPcts.fun,e,r,f;
   if(sum>100){
@@ -199,12 +234,12 @@ function sweep(vault,left,sweepPcts){
 }
 function processPaydays(state,now){
   if(!state.startDate)return false;
-  var pd=state.paydayDow,changed=false,guard=0;
+  var pd=state.paydayDow,cyc=state.payCycle||"week",dom=state.paydayDom||1,changed=false,guard=0;
   var have={};state.salaries.forEach(function(s){have[s.date]=1;});
-  var d=nextPayday(pd,startOfDay(state.startDate));
-  while(d<=startOfDay(now)&&guard++<120){
+  var d=nextPaydayOf(cyc,pd,dom,startOfDay(state.startDate));
+  while(d<=startOfDay(now)&&guard++<240){
     if(!have[iso(d)]){
-      var sug=suggestSalary(state.payments,pd,addDays(d,1),state.safetyPct);
+      var sug=suggestSalary(state.payments,cyc,pd,dom,addDays(d,1),state.safetyPct);
       if(sug.salary>0){
         var pay=Math.min(state.vault,sug.salary);
         state.vault-=pay;state.spend+=pay;
@@ -216,21 +251,19 @@ function processPaydays(state,now){
         changed=true;
       }
     }
-    d=nextPayday(pd,addDays(d,1));
+    d=nextPaydayOf(cyc,pd,dom,addDays(d,1));
   }
   return changed;
 }
-function daysToPayday(paydayDow,now){
-  var a=nextPayday(paydayDow,now),t=startOfDay(now);
-  var n=Math.round((a-t)/DAY);
-  if(n===0){return 7;}
-  return n;
+function daysToPayday(cycle,dow,dom,now){
+  var a=nextPaydayOf(cycle,dow,dom,now),t=startOfDay(now);
+  return Math.round((a-t)/DAY);
 }
 function dailySafe(state,now){
-  var n=daysToPayday(state.paydayDow,now);
+  var n=daysToPayday(state.payCycle||"week",state.paydayDow,state.paydayDom||1,now);
   return {perDay:Math.floor(state.spend/Math.max(1,n)),days:n};
 }
-if(typeof module!=='undefined'){module.exports={DAY:DAY,WEEK:WEEK,startOfDay:startOfDay,addDays:addDays,iso:iso,nextPayday:nextPayday,periodIndex:periodIndex,weeklyIncome:weeklyIncome,suggestSalary:suggestSalary,sweep:sweep,processPaydays:processPaydays,daysToPayday:daysToPayday,dailySafe:dailySafe};}
+if(typeof module!=='undefined'){module.exports={DAY:DAY,WEEK:WEEK,startOfDay:startOfDay,addDays:addDays,iso:iso,daysInMonth:daysInMonth,nextPaydayOf:nextPaydayOf,nextPayday:nextPayday,periodIndex:periodIndex,weeklyIncome:weeklyIncome,suggestSalary:suggestSalary,sweep:sweep,processPaydays:processPaydays,daysToPayday:daysToPayday,dailySafe:dailySafe};}
 </script>
 <script>
 /* ============ I18N ============ */
@@ -245,22 +278,22 @@ en:{
  reinvest:"Reinvest", fun:"Fun", jarEm:"For the weeks work disappears", jarRe:"Back into your hustle",
  jarFun:"Guilt-free spending", total:"Total money", weeklySalary:"Your weekly salary",
  salaryMathTitle:"How Hisaab picks your salary",
- salaryMath:"Your last 8 weeks, empty ones included, are averaged. You get {p}% of that average. The empty weeks pull the number down on purpose, so a slow stretch can never break your salary. And the vault always keeps one full salary untouched as a buffer before anything else is shared out.",
+ salaryMath:"Your last 8 paydays added and averaged. You keep {p}% as salary. Empty weeks pull the average down on purpose, so one slow week cannot cut your pay.",
  nextPayday:"Next payday", lastPaydays:"Payday history", noData:"No payday history yet",
  addPayment:"Add payment", addSpend:"Add expense", amount:"Amount", source:"Where it came from",
  note:"Note (optional)", date:"Date", save:"Save", cancel:"Cancel", delete:"Delete",
  affordQ:"What do you want to buy?", check:"Check it",
  affOk:"Yes, safely.", dayU:"day", daysU:"days", affOkLeft:"{x} would remain for the {n} {w} until payday.",
- affNo:"Not this week.", affNoShort:"It is {x} more than what is left in this week's budget.",
+ affNo:"Not this week.", affNoShort:"Too much for now. Only {x} is left this week.",
  affFun:"Your Fun jar ({x}) could cover the gap. Move it in the Jars tab.",
  earned:"Total earned", avgWeek:"Average week", worstWeek:"Worst week",
  payments:"Payments", spending:"Spending", weeksChart:"Last 8 weeks of income", paydayDay:"Payday day",
- safety:"Safety %", safetyHelp:"Lower = safer salary, bigger cushion. 80 is the sweet spot.",
+ safety:"Your salary %", safetyHelp:"How much of your average money becomes your salary. 80 is a good start.",
  sweepTitle:"After payday, leftover splits", sweepHelp:"What is left after your salary is paid gets divided. The Vault keeps the rest for future paydays.",
  settings:"Settings", language:"Language", currency:"Currency",
  lessons:"60-second money lessons", data:"Your data", exportD:"Export backup (.json)",
  importD:"Import backup", startFresh:"Clear everything, start fresh", loadDemo:"Load demo data",
- about:"Hisaab v2.2. Offline-first. Your money never leaves this device.",
+ about:"Hisaab v3. Offline-first. Your money never leaves this device.",
  demoBanner:"You are looking at DEMO data so every screen shows life. Use Money > start fresh for your real numbers.",
  hello:"Hello, {x}", welcomeTitle:"Welcome to Hisaab",
  welcomeBody:"A salary for people without salaries. Everything stays on this device: no account, no internet, no one to trust.",
@@ -281,7 +314,12 @@ en:{
  days:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
  months:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
  emptyW:"Your journey starts with one payment. Add the money that came in this week.",
- weekShort:"W"
+  weekShort:"W",
+  cycleWeek:"Payday every week", cycleMonth:"Payday every month", payCycleLbl:"When does your money come?",
+  paydayDate:"Payday date", domHelp:"Pick the date of the month your money arrives.",
+  monthSalary:"Your monthly salary", avgMonth:"Average month", worstMonth:"Worst month", basedOnM:"based on your last 3 months",
+  salaryMathM:"Your last 3 months added and averaged. You keep {p}% as salary.",
+  splitMine:"Your split, your choice", approxPer:"per payday", salaryRow:"Salary", pinLater:"Want a lock? You can add a PIN later in the More tab."
 },
 ur:{
  appName:"حساب", tagline:"بغیر تنخواہ والوں کے لیے تنخواہ", demo:"ڈیمو",
@@ -293,22 +331,22 @@ ur:{
  reinvest:"دوبارہ لگائیں", fun:"مزہ", jarEm:"ان ہفتوں کے لیے جب کام غائب ہو جاتا ہے", jarRe:"اپنے کام میں واپس",
  jarFun:"بلا وجہ کا خرچ، بلا فکر", total:"کل پیسہ", weeklySalary:"آپ کی ہفتہ وار تنخواہ",
  salaryMathTitle:"حساب تنخواہ کیسے طے کرتا ہے",
- salaryMath:"پچھلے 8 ہفتے، خالی ہفتوں سمیت، جمع کر کے اوسط نکالی جاتی ہے۔ آپ کو اس اوسط کا {p}% ملتا ہے۔ خالی ہفتے جان بوجھ کر اوسط گراتے ہیں تاکہ سست ہفتہ آپ کی تنخواہ نہ توڑ سکے۔ اور خزانہ ہمیشہ ایک پوری تنخواہ بطور بفر روکے رہتا ہے، باقی اسی کے بعد بانٹا جاتا ہے۔",
+ salaryMath:"پچھلے 8 تنخواہ دن جمع کریں اور 8 پر تقسیم کریں۔ اوسط کا {p}% آپ کی تنخواہ ہے۔ خالی ہفتے اوسط گراتے ہیں تاکہ ایک کمزور ہفتہ آپ کی تنخواہ نہ توڑ سکے۔",
  nextPayday:"اگلی تنخواہ", lastPaydays:"تنخواہ کا ریکارڈ", noData:"ابھی کوئی تنخواہ نہیں",
  addPayment:"ادائیگی شامل کریں", addSpend:"خرچ شامل کریں", amount:"رقم", source:"کہاں سے آیا",
  note:"نوٹ (اختیاری)", date:"تاریخ", save:"محفوظ کریں", cancel:"منسوخ", delete:"حذف",
  affordQ:"آپ کیا خریدنا چاہتے ہیں؟", check:"چیک کریں",
  affOk:"جی، آرام سے۔", dayU:"دن", daysU:"دنوں", affOkLeft:"تنخواہ تک باقی {n} {w} میں {x} بچے گا۔",
- affNo:"اس ہفتے نہیں۔", affNoShort:"یہ اس ہفتے کے بچے ہوئے بجٹ سے {x} زیادہ ہے۔",
+ affNo:"اس ہفتے نہیں۔", affNoShort:"ابھی بہت زیادہ ہے۔ اس ہفتے صرف {x} بچے ہیں۔",
  affFun:"آپ کا مزہ والا ڈبا ({x}) یہ فرق پورا کر سکتا ہے۔ ڈبے کے ٹیب سے منتقل کریں۔",
  earned:"کل کمائی", avgWeek:"اوسط ہفتہ", worstWeek:"سب سے کمزور ہفتہ",
  payments:"ادائیگیاں", spending:"خرچ", weeksChart:"پچھلے 8 ہفتوں کی کمائی", paydayDay:"تنخواہ کا دن",
- safety:"سیفٹی فیصد", safetyHelp:"کم = زیادہ محفوظ تنخواہ، بڑا بچاؤ۔ 80 بہترین ہے۔",
+ safety:"تنخواہ کا حصہ", safetyHelp:"آپ کی اوسط کمائی کا اتنا حصہ تنخواہ بنتا ہے۔ 80 اچھی شروعات ہے۔",
  sweepTitle:"تنخواہ کے بعد باقی رقم", sweepHelp:"تنخواہ دینے کے بعد جو بچے وہ ڈبوں میں بانٹا جاتا ہے۔ خزانہ باقی اگلی تنخواہوں کے لیے رکھتا ہے۔",
  settings:"سیٹنگز", language:"زبان", currency:"کرنسی",
  lessons:"60 سیکنڈ کے پیسے کے سبق", data:"آپ کا ڈیٹا", exportD:"بیک اپ محفوظ کریں (.json)",
  importD:"بیک اپ کھولیں", startFresh:"سب صاف کریں، نئی شروعات", loadDemo:"ڈیمو ڈیٹا لگائیں",
- about:"حساب v2.2۔ آف لائن چلتا ہے۔ آپ کا پیسہ اس فون سے باہر نہیں جاتا۔",
+ about:"حساب v3۔ آف لائن چلتا ہے۔ آپ کا پیسہ اس فون سے باہر نہیں جاتا۔",
  demoBanner:"یہ ڈیمو ڈیٹا ہے تاکہ ہر اسکرین زندہ دکھے۔ اپنے اصل پیسے کے لیے پیسہ > سب صاف کریں استعمال کریں۔",
  hello:"سلام، {x}", welcomeTitle:"حساب میں خوش آمدید",
  welcomeBody:"بغیر تنخواہ والوں کے لیے تنخواہ۔ سب کچھ اسی فون میں رہتا ہے: نہ اکاؤنٹ، نہ انٹرنیٹ، نہ کسی پر بھروسہ۔",
@@ -329,7 +367,12 @@ ur:{
  days:["اتوار","پیر","منگل","بدھ","جمعرات","جمعہ","ہفتہ"],
  months:["جنوری","فروری","مارچ","اپریل","مئی","جون","جولائی","اگست","ستمبر","اکتوبر","نومبر","دسمبر"],
  emptyW:"آپ کا سفر ایک ادائیگی سے شروع ہوتا ہے۔ اس ہفتے آنے والا پیسہ شامل کریں۔",
- weekShort:"ہ"
+  weekShort:"ہ",
+  cycleWeek:"ہر ہفتے تنخواہ", cycleMonth:"ہر مہینے تنخواہ", payCycleLbl:"پیسہ کب آتا ہے؟",
+  paydayDate:"تنخواہ کی تاریخ", domHelp:"وہ تاریخ چنیں جس دن پیسہ آتا ہے۔",
+  monthSalary:"آپ کی ماہانہ تنخواہ", avgMonth:"اوسط مہینہ", worstMonth:"سب سے کمزور مہینہ", basedOnM:"پچھلے 3 مہینوں کی بنیاد پر",
+  salaryMathM:"پچھلے 3 مہینے جمع کریں اور 3 پر تقسیم کریں۔ اوسط کا {p}% آپ کی تنخواہ بنتا ہے۔",
+  splitMine:"بانٹنا: آپ کی مرضی", approxPer:"فی تنخواہ", salaryRow:"تنخواہ", pinLater:"لاک چاہیے؟ More میں جا کر پن لگائیں۔"
 }};
 var CURR={PKR:"Rs ",USD:"$",GBP:"£",AED:"AED ",SAR:"SAR "};
 function t(k,vars){var s=(I18N[S.lang]||I18N.en)[k]||I18N.en[k]||k;
@@ -344,7 +387,7 @@ function amtOK(a){a=Number(a);return isFinite(a)&&a>0&&a<=999999999;}
 /* ============ STATE ============ */
 function freshState(){return {
   v:1, lang:(navigator.language||"en").slice(0,2)==="ur"?"ur":"en", onboarded:false, demo:false,
-  currency:"PKR", paydayDow:5, safetyPct:80,
+  currency:"PKR", paydayDow:5, paydayDom:1, payCycle:"week", safetyPct:80,
   sweep:{emergency:25,reinvest:15,fun:10},
   vault:0, spend:0, emergency:0, reinvest:0, fun:0,
   payments:[], expenses:[], salaries:[], startDate:null,
@@ -356,7 +399,7 @@ function load(){try{S=JSON.parse(localStorage.getItem("hisaab_v1"))||null;}catch
 function save(){try{localStorage.setItem("hisaab_v1",JSON.stringify(S));}catch(e){}}
 /* ============ DEMO DATA ============ */
 function seedDemo(){
-  var op=S?S.pin:null,onm=S?S.name:null;S=freshState();if(op)S.pin=op;if(onm)S.name=onm; S.demo=true; S.onboarded=true;
+  var op=S?S.pin:null,onm=S?S.name:null,ol=S?S.lang:null;S=freshState();if(op)S.pin=op;if(onm)S.name=onm;if(ol)S.lang=ol; S.demo=true; S.onboarded=true;
   var now=startOfDay(new Date());
   S.startDate=iso(addDays(now,-66));
   function mk(da,amt,src,note){return {date:iso(addDays(now,-da)),amount:amt,src:src,note:note||""};}
@@ -474,10 +517,10 @@ function weekLabel(i,n){ // i=0 oldest
 }
 /* ============ HOME ============ */
 function renderHome(){
-  var now=new Date(), sug=suggestSalary(S.payments,S.paydayDow,now,S.safetyPct), ds=dailySafe(S,now);
-  var nxt=nextPayday(S.paydayDow,now);
-  var pdTxt = ds.days===7&&startOfDay(nxt).getTime()===startOfDay(now).getTime() ? t("paydayToday")
-    : (ds.days===1?t("paydayTomorrow"):t("paydayIn",{n:ds.days%7===0?7:ds.days}));
+  var now=new Date(), sug=salarySug(now), ds=dailySafe(S,now);
+  var nxt=nextPaydayOf(S.payCycle||"week",S.paydayDow,S.paydayDom||1,now);
+  var isToday=startOfDay(nxt).getTime()===startOfDay(now).getTime();
+  var pdTxt = isToday ? t("paydayToday") : (ds.days===1?t("paydayTomorrow"):t("paydayIn",{n:ds.days}));
   var h="";
   if(S.name)h+='<div class="expl" style="margin:0 2px 10px">'+t("hello",{x:esc(S.name)})+'</div>';
   if(S.demo)h+='<div class="banner">'+t("demoBanner")+"</div>";
@@ -485,8 +528,8 @@ function renderHome(){
   h+='<div class="card hero"><div class="lbl">'+t("safeToday")+'</div><div class="row"><div class="big bigmoney" id="bigNum">'+fmt(ds.perDay)+"</div></div>";
   h+='<div style="display:flex;justify-content:space-between;align-items:center;margin-top:2px"><div class="meta">'+t("perDay")+"</div>";
   h+='<span class="chip '+(ds.days<=2?"warn":"good")+'">'+pdTxt+"</span></div></div>";
-  h+='<div class="btnrow" style="margin-bottom:12px"><button class="btn small" style="flex:1" onclick="openIncome()">'+t("addIncome")+'</button><button class="btn small ghost" style="flex:1" onclick="openExpense()">'+t("addExpense")+'</button><button class="btn small ghost" style="flex:1" onclick="openAfford()">'+t("afford")+"</button></div>";
-  h+='<div class="card tight"><div style="display:flex;justify-content:space-between;align-items:center"><div><div class="lbl" style="font-size:11.5px;color:var(--dim);font-weight:600">'+t("weeklySalary")+'</div><div style="font-size:23px;font-weight:800" class="bigmoney">'+fmt(sug.salary)+"</div></div>";
+  h+='<div class="btnrow" style="margin-bottom:12px"><button class="btn" style="flex:1" onclick="openIncome()">'+t("addIncome")+'</button><button class="btn ghost" style="flex:1" onclick="openExpense()">'+t("addExpense")+'</button><button class="btn ghost" style="flex:1" onclick="openAfford()">'+t("afford")+"</button></div>";
+  h+='<div class="card tight"><div style="display:flex;justify-content:space-between;align-items:center"><div><div class="lbl" style="font-size:11.5px;color:var(--dim);font-weight:600">'+(S.payCycle==="month"?t("monthSalary"):t("weeklySalary"))+'</div><div style="font-size:23px;font-weight:800" class="bigmoney">'+fmt(sug.salary)+"</div></div>";
   h+='<div style="text-align:right"><div class="lbl" style="font-size:11.5px;color:var(--dim);font-weight:600">'+t("nextPayday")+'</div><div style="font-size:14.5px;font-weight:700">'+t("days")[nxt.getDay()]+", "+dstr(iso(nxt))+"</div></div></div>";
   if(!sug.enough)h+='<div class="expl" style="margin-top:9px">'+t("notEnough")+"</div>";
   h+="</div>";
@@ -500,7 +543,7 @@ function recentEvents(n){
   var ev=[];
   S.payments.forEach(function(p){ev.push({t:"in",d:p.date,a:p.amount,x:p.note||p.src});});
   S.expenses.forEach(function(p){ev.push({t:"out",d:p.date,a:-p.amount,x:p.note});});
-  S.salaries.forEach(function(p){ev.push({t:"sal",d:p.date,a:p.amount,x:t("weeklySalary")});});
+  S.salaries.forEach(function(p){ev.push({t:"sal",d:p.date,a:p.amount,x:t("salaryRow")});});
   ev.sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:0;});
   return ev.slice(0,n);
 }
@@ -537,11 +580,11 @@ function renderJars(){
 /* ============ MONEY ============ */
 function renderMoney(){
   var now=new Date(),w=weeklyIncome(S.payments,S.paydayDow,now,8).weeks;
-  var sug=suggestSalary(S.payments,S.paydayDow,now,S.safetyPct);
+  var sug=salarySug(now);
   var tot=S.payments.reduce(function(a,p){return a+p.amount;},0);
   var h="";
   if(S.demo)h+='<div class="banner">'+t("demoBanner")+"</div>";
-  h+='<div class="btnrow" style="margin-bottom:12px"><button class="btn small" style="flex:1" onclick="openIncome()">'+t("addIncome")+'</button><button class="btn small ghost" style="flex:1" onclick="openExpense()">'+t("addExpense")+"</button></div>";
+  h+='<div class="btnrow" style="margin-bottom:12px"><button class="btn" style="flex:1" onclick="openIncome()">'+t("addIncome")+'</button><button class="btn ghost" style="flex:1" onclick="openExpense()">'+t("addExpense")+"</button></div>";
   h+='<div class="kpi"><div class="k"><div class="n">'+t("earned")+'</div><div class="v bigmoney">'+fmt(tot)+'</div></div><div class="k"><div class="n">'+t("avgWeek")+'</div><div class="v bigmoney">'+fmt(sug.avg)+'</div></div><div class="k"><div class="n">'+t("worstWeek")+'</div><div class="v bigmoney">'+fmt(sug.worst)+"</div></div></div>";
   h+='<h2 class="sec">'+t("weeksChart")+"</h2>";
   h+='<div class="card">'+(S.payments.length?chartSVG(w,sug.avg):'<div class="empty">'+t("emptyW")+"</div>")+"</div>";
@@ -573,13 +616,13 @@ function renderMoney(){
 }
 /* ============ SALARY ============ */
 function renderSalary(){
-  var now=new Date(),sug=suggestSalary(S.payments,S.paydayDow,now,S.safetyPct),nxt=nextPayday(S.paydayDow,now);
+  var now=new Date(),sug=salarySug(now),nxt=nextPaydayOf(S.payCycle||"week",S.paydayDow,S.paydayDom||1,now);
   var h="";
   if(S.demo)h+='<div class="banner">'+t("demoBanner")+"</div>";
-  h+='<div class="card hero" style="text-align:center"><div class="lbl">'+t("weeklySalary")+'</div><div style="font-size:40px;font-weight:800;color:var(--acc1)" class="bigmoney" id="salBig">'+fmt(sug.salary)+'</div><div class="meta" style="margin-top:4px">'+t("basedOn")+"</div></div>";
-  h+='<div class="card tight"><b style="font-size:14px">'+t("salaryMathTitle")+'</b><div class="expl" style="margin-top:7px" id="salMath">'+t("salaryMath",{p:S.safetyPct})+"</div>";
-  h+='<div style="margin-top:10px"><div class="statline"><span>'+t("avgWeek")+"</span><b>"+fmt(sug.avg)+"</b></div>";
-  h+='<div class="statline"><span>'+t("worstWeek")+"</span><b>"+fmt(sug.worst)+"</b></div>";
+  h+='<div class="card hero" style="text-align:center"><div class="lbl">'+(S.payCycle==="month"?t("monthSalary"):t("weeklySalary"))+'</div><div style="font-size:40px;font-weight:800;color:var(--acc1)" class="bigmoney" id="salBig">'+fmt(sug.salary)+'</div><div class="meta" style="margin-top:4px">'+(S.payCycle=="month"?t("basedOnM"):t("basedOn"))+"</div></div>";
+  h+='<div class="card tight"><b style="font-size:14px">'+t("salaryMathTitle")+'</b><div class="expl" style="margin-top:7px" id="salMath">'+(S.payCycle=="month"?t("salaryMathM",{p:S.safetyPct}):t("salaryMath",{p:S.safetyPct}))+"</div>";
+  h+='<div style="margin-top:10px"><div class="statline"><span>'+(S.payCycle=="month"?t("avgMonth"):t("avgWeek"))+"</span><b>"+fmt(sug.avg)+"</b></div>";
+  h+='<div class="statline"><span>'+(S.payCycle=="month"?t("worstMonth"):t("worstWeek"))+"</span><b>"+fmt(sug.worst)+"</b></div>";
   h+='<div class="statline"><span>'+t("nextPayday")+"</span><b>"+t("days")[nxt.getDay()]+", "+dstr(iso(nxt))+"</b></div></div></div>";
   h+='<h2 class="sec">'+t("lastPaydays")+"</h2>";
   if(!S.salaries.length)h+='<div class="empty">'+t("noPaydays")+"</div>";
@@ -587,22 +630,35 @@ function renderSalary(){
     h+='<div class="card tight">';
     S.salaries.slice().reverse().slice(0,10).forEach(function(s){
       var short=s.amount<s.asked;
-      h+='<div class="rowitem"><div><div class="t1">'+t("days")[new Date(s.date+"T00:00:00").getDay()]+", "+dstr(s.date)+"</div>";
+      h+='<div class="rowitem"><div><div class="t1">'+dstr(s.date)+"</div>";
       h+='<div class="t2">'+(short?t("asked")+" "+fmt(s.asked)+" · "+t("waiting"):t("salaryPaid"))+"</div></div>";
       h+='<div class="v '+(short?"":"in")+' bigmoney">'+fmt(s.amount)+"</div></div>";
     });
     h+="</div>";
   }
   h+='<h2 class="sec">'+t("settings")+"</h2>";
-  h+='<div class="card tight"><label class="fl">'+t("paydayDay")+"</label><div class='seg' id='segDay'>";
-  for(var i=0;i<7;i++){h+='<button data-d="'+i+'" class="'+(S.paydayDow===i?"on":"")+'">'+t("days")[i]+"</button>";}
-  h+="</div>";
+  h+='<div class="card tight"><label class="fl">'+t("payCycleLbl")+"</label><div class='seg' id='segCyc'>";
+  h+='<button data-c="week" class="'+(S.payCycle!=="month"?"on":"")+'">'+t("cycleWeek")+'</button>';
+  h+='<button data-c="month" class="'+(S.payCycle==="month"?"on":"")+'">'+t("cycleMonth")+"</button></div>";
+  if(S.payCycle==="month"){
+    h+='<label class="fl">'+t("paydayDate")+"</label><div class='seg domgrid' id='segDom'>";
+    for(var di=1;di<=28;di++){h+='<button data-dom="'+di+'" class="'+(S.paydayDom===di?"on":"")+'">'+di+"</button>";}
+    h+="</div><div class='expl'>"+t("domHelp")+"</div>";
+  }else{
+    h+='<label class="fl">'+t("paydayDay")+"</label><div class='seg' id='segDay'>";
+    for(var i=0;i<7;i++){h+='<button data-d="'+i+'" class="'+(S.paydayDow===i?"on":"")+'">'+t("days")[i]+"</button>";}
+    h+="</div>";
+  }
   h+='<label class="fl">'+t("safety")+" · <span id='safV'>"+S.safetyPct+"%</span></label>";
   h+='<input class="slider" type="range" min="50" max="95" step="5" value="'+S.safetyPct+'" id="safS"><div class="expl">'+t("safetyHelp")+"</div>";
-  h+='<label class="fl" style="margin-top:14px">'+t("sweepTitle")+"</label><div class='expl'>"+t("sweepHelp")+"</div>";
+  h+='</div>';
+  h+='<h2 class="sec">'+t("splitMine")+'</h2><div class="card tight"><div class="expl">'+t("sweepHelp")+'</div>';
+  var JHELP={emergency:"jarEm",reinvest:"jarRe",fun:"jarFun"};
   ["emergency","reinvest","fun"].forEach(function(k){
-    h+='<label class="fl">'+t(k)+' · <span id="sw_'+k+'">'+S.sweep[k]+'%</span></label>';
+    var est=Math.round(sug.avg*(100-S.safetyPct)/100*S.sweep[k]/100/10)*10;
+    h+='<div class="jarline"><label class="fl">'+t(k)+' · <span id="sw_'+k+'">'+S.sweep[k]+'%</span> · <b id="swr_'+k+'" class="bigmoney">'+fmt(est)+'</b> '+t("approxPer")+'</label>';
     h+='<input class="slider" type="range" min="0" max="40" step="5" value="'+S.sweep[k]+'" data-sw="'+k+'">';
+    h+='<div class="expl">'+t(JHELP[k])+'</div>';
   });
   h+="</div>";
   document.getElementById("v-salary").innerHTML=h;
@@ -632,6 +688,7 @@ var SRCS=["JazzCash","Easypaisa","Cash","PayPal","Other"];
 function openIncome(){
   var h="<h3>"+t("addPayment")+"</h3>";
   h+='<label class="fl">'+t("amount")+" ("+(CURR[S.currency]||"")+")</label><input class='f' id='f_amt' type='number' inputmode='decimal' min='0' max='999999999' placeholder='0'>";
+  h+='<div class="srcgrid" style="margin-top:8px" id="f_chips">'+[100,500,1000].map(function(v){return '<button type="button" data-v="'+v+'">'+fmt(v)+'</button>';}).join("")+'</div>';
   h+='<label class="fl">'+t("source")+"</label><div class='srcgrid' id='f_src'>";
   SRCS.forEach(function(s,i){h+='<button data-s="'+s+'" class="'+(i===0?"on":"")+'">'+s+"</button>";});
   h+="</div>";
@@ -642,6 +699,7 @@ function openIncome(){
   openSheet(h);
   document.querySelectorAll("#f_src button").forEach(function(b){b.onclick=function(){
     document.querySelectorAll("#f_src button").forEach(function(x){x.classList.remove("on");});b.classList.add("on");};});
+  document.querySelectorAll("#f_chips button").forEach(function(b){b.onclick=function(){var el=document.getElementById("f_amt");el.value=(parseFloat(el.value)||0)+(+b.dataset.v);};});
   document.getElementById("f_amt").focus();
 }
 function saveIncome(){
@@ -664,11 +722,14 @@ function openExpense(){
   var h="<h3>"+t("addSpend")+"</h3>";
   h+='<div class="expl" style="margin-bottom:10px">'+t("spend")+": <b class='bigmoney'>"+fmt(S.spend)+"</b></div>";
   h+='<label class="fl">'+t("amount")+" ("+(CURR[S.currency]||"")+")</label><input class='f' id='e_amt' type='number' inputmode='decimal' min='0' max='999999999' placeholder='0'>";
+  h+='<div class="srcgrid" style="margin-top:8px" id="e_chips">'+[100,500,1000].map(function(v){return '<button type="button" data-v="'+v+'">'+fmt(v)+'</button>';}).join("")+'</div>';
   h+='<label class="fl">'+t("catNote")+"</label><input class='f' id='e_note' type='text'>";
   h+='<div id="e_warn"></div>';
   h+='<div class="btnrow" style="margin-top:16px"><button class="btn small ghost" onclick="closeSheet()">'+t("cancel")+'</button><button class="btn" style="flex:1" onclick="saveExpense()">'+t("save")+"</button></div>";
   if(S.demo)h+='<div class="banner" style="margin-top:10px">'+t("demoHint")+'</div>';
-  openSheet(h);document.getElementById("e_amt").focus();
+  openSheet(h);
+  document.querySelectorAll("#e_chips button").forEach(function(b){b.onclick=function(){var el=document.getElementById("e_amt");el.value=(parseFloat(el.value)||0)+(+b.dataset.v);};});
+  document.getElementById("e_amt").focus();
   document.getElementById("e_amt").addEventListener("input",function(){
     var a=parseFloat(this.value)||0,w=document.getElementById("e_warn");
     w.innerHTML=(a>S.spend)?'<div class="banner" style="margin-top:10px">'+t("spendOnly",{x:fmt(S.spend)})+"</div>":"";
@@ -761,6 +822,8 @@ function importData(inp){
       ["vault","spend","emergency","reinvest","fun"].forEach(function(q){var v=dnum(j[q]);nw[q]=(v===null||v<0)?0:Math.min(Math.round(v),999999999);});
       nw.startDate=diso(j.startDate)||iso(startOfDay(new Date()));
       if(typeof j.paydayDow==="number"&&j.paydayDow>=0&&j.paydayDow<=6&&j.paydayDow%1===0)nw.paydayDow=j.paydayDow;
+      if(j.payCycle==="month"||j.payCycle==="week")nw.payCycle=j.payCycle;
+      if(typeof j.paydayDom==="number"&&j.paydayDom>=1&&j.paydayDom<=28&&j.paydayDom%1===0)nw.paydayDom=Math.round(j.paydayDom);
       if(typeof j.safetyPct==="number"&&j.safetyPct>=50&&j.safetyPct<=95)nw.safetyPct=Math.round(j.safetyPct);
       if(j.sweep&&typeof j.sweep==="object"&&!Array.isArray(j.sweep)){["emergency","reinvest","fun"].forEach(function(q){var v=dnum(j.sweep[q]);if(v!==null&&v>=0&&v<=100)nw.sweep[q]=Math.round(v);});}
       function payRow(p){var d=diso(p&&p.date),am=dnum(p&&p.amount);if(!d||am===null||am<=0)return null;return {date:d,amount:Math.min(Math.round(am),999999999),src:dtxt(p.src,30),note:dtxt(p.note,120)};}
@@ -795,16 +858,16 @@ function openWelcome(){
   var h='<h3 style="text-align:center">'+t("welcomeTitle")+'</h3>';
   h+='<p class="expl" style="text-align:center;margin-top:6px">'+t("welcomeBody")+'</p>';
   h+='<label class="fl" style="margin-top:12px">'+t("nameLbl")+'</label><input class="f" id="w_name" maxlength="20">';
-  h+='<label class="fl" style="margin-top:8px">'+t("pinLbl")+'</label><input class="f" id="w_pin" inputmode="numeric" maxlength="4">';
+  h+='<div class="expl" style="margin-top:8px">'+t("pinLater")+'</div>';
   h+='<div class="btnrow" style="margin-top:14px"><button class="btn small ghost" onclick="welcomeDemo()">'+t("tryDemo")+'</button><button class="btn" style="flex:1" onclick="welcomeReal()">'+t("startReal")+'</button></div>';
   openSheet(h);document.getElementById("w_name").focus();
 }
 function welcomeReal(){
-  var n=document.getElementById("w_name").value.trim(),p=document.getElementById("w_pin").value;
-  if(p&&!/^[0-9]{4}$/.test(p)){toast(t("wrongPin"));return;}
+  var n=document.getElementById("w_name").value.trim();
+  var ol=S?S.lang:null;
   S=freshState();S.onboarded=true;S.startDate=iso(startOfDay(new Date()));
+  if(ol)S.lang=ol;
   if(n)S.name=n;
-  if(p)S.pin=hash4(p);
   window.__unlocked=true;
   save();closeSheet();renderAll();
 }
@@ -823,7 +886,7 @@ function tryUnlock(){
   window.__tries=(window.__tries||0)+1;toast(t("wrongPin"));document.getElementById("lock_pin").value="";
   if(window.__tries>=3){window.__lockUntil=Date.now()+30000;window.__tries=0;}
 }
-function askForgot(){confirmSheet(t("startOverAsk"),function(){window.__unlocked=true;S=freshState();S.onboarded=true;S.startDate=iso(startOfDay(new Date()));save();closeSheet();renderTabs();renderAll();});}
+function askForgot(){confirmSheet(t("startOverAsk"),function(){window.__unlocked=true;var ol=S.lang;S=freshState();if(ol)S.lang=ol;S.onboarded=true;S.startDate=iso(startOfDay(new Date()));save();closeSheet();renderTabs();renderAll();});}
 /* ============ PIN MANAGEMENT ============ */
 function askSetPin(){openSheet('<h3>'+t("pinAdd")+'</h3><label class="fl">'+t("pinNew")+'</label><input class="f" id="p1" inputmode="numeric" maxlength="4" type="password"><div class="btnrow" style="margin-top:14px"><button class="btn small ghost" onclick="closeSheet()">'+t("cancel")+'</button><button class="btn" style="flex:1" onclick="setPin2()">'+t("apply")+'</button></div>');document.getElementById("p1").focus();}
 function setPin2(){var p=document.getElementById("p1").value;if(!/^[0-9]{4}$/.test(p)){toast(t("wrongPin"));return;}S.pin=hash4(p);window.__unlocked=true;save();closeSheet();toast(t("pinSet"));renderAll();}
@@ -860,9 +923,25 @@ function applyLang(){
   document.documentElement.setAttribute("dir",S.lang==="ur"?"rtl":"ltr");
   document.getElementById("langBtn").textContent=S.lang==="ur"?"EN":"اردو";
 }
+function showLangGate(){
+  var g=document.getElementById("langGate");
+  if(!g){bootApp();return;}
+  g.style.display="flex";
+  document.getElementById("gUr").onclick=function(){pickLang("ur");};
+  document.getElementById("gEn").onclick=function(){pickLang("en");};
+}
+function pickLang(l){
+  S.lang=l;save();
+  var g=document.getElementById("langGate");if(g)g.style.display="none";
+  bootApp();
+}
 function init(){
   load();
   if(!S)S=freshState();
+  if(!S.onboarded){showLangGate();return;}
+  bootApp();
+}
+function bootApp(){
   var changed=processPaydays(S,now());
   if(changed)save();
   applyLang();
@@ -875,15 +954,19 @@ function init(){
     if(e.key!=="Enter"||e.target.tagName==="BUTTON"||e.target.tagName==="SELECT")return;
     var bs=this.querySelectorAll(".btnrow .btn:not(.ghost):not(.small)");
     if(bs.length)bs[bs.length-1].click();});
-  document.getElementById("segDay")&&document.getElementById("v-salary").addEventListener("click",function(e){
+  document.getElementById("v-salary").addEventListener("click",function(e){
     var b=e.target.closest("button[data-d]");
     if(b){S.paydayDow=+b.dataset.d;save();renderAll();return;}
+    var c=e.target.closest("button[data-c]");
+    if(c){S.payCycle=c.dataset.c;save();renderAll();return;}
+    var dm=e.target.closest("button[data-dom]");
+    if(dm){S.paydayDom=+dm.dataset.dom;save();renderAll();return;}
     var sw=e.target.closest("input[data-sw]");
   });
   document.getElementById("v-salary").addEventListener("input",function(e){
     var el=e.target;
-    if(el.id==="safS"){S.safetyPct=+el.value;document.getElementById("safV").textContent=el.value+"%";var sg2=suggestSalary(S.payments,S.paydayDow,new Date(),S.safetyPct);var sb=document.getElementById("salBig");if(sb)sb.textContent=fmt(sg2.salary);var sm=document.getElementById("salMath");if(sm)sm.textContent=t("salaryMath",{p:S.safetyPct});save();clearTimeout(window.__sr);window.__sr=setTimeout(renderHome,400);}
-    if(el.dataset&&el.dataset.sw){var k2=el.dataset.sw,others=0;["emergency","reinvest","fun"].forEach(function(q){if(q!==k2)others+=S.sweep[q];});var cap=Math.max(0,100-others);if(+el.value>cap)el.value=cap;S.sweep[k2]=+el.value;document.getElementById("sw_"+k2).textContent=el.value+"%";save();}
+    if(el.id==="safS"){S.safetyPct=+el.value;document.getElementById("safV").textContent=el.value+"%";var sg2=salarySug(new Date());var sb=document.getElementById("salBig");if(sb)sb.textContent=fmt(sg2.salary);var sm=document.getElementById("salMath");if(sm)sm.textContent=(S.payCycle==="month"?t("salaryMathM",{p:S.safetyPct}):t("salaryMath",{p:S.safetyPct}));save();clearTimeout(window.__sr);window.__sr=setTimeout(renderHome,400);}
+    if(el.dataset&&el.dataset.sw){var k2=el.dataset.sw,others=0;["emergency","reinvest","fun"].forEach(function(q){if(q!==k2)others+=S.sweep[q];});var cap=Math.max(0,100-others);if(+el.value>cap)el.value=cap;S.sweep[k2]=+el.value;document.getElementById("sw_"+k2).textContent=el.value+"%";var sg3=salarySug(new Date()),est=Math.round(sg3.avg*(100-S.safetyPct)/100*S.sweep[k2]/100/10)*10,sr=document.getElementById("swr_"+k2);if(sr)sr.textContent=fmt(est);save();}
   });
   document.getElementById("v-salary").addEventListener("change",function(e){if(e.target.classList&&e.target.classList.contains("slider"))renderAll();});
   var firstSal=S.salaries.length?S.salaries[S.salaries.length-1]:null;
