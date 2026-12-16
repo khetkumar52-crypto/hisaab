@@ -44,7 +44,7 @@ main{flex:1;padding:6px 16px 12px}
 h2.sec{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--dim);margin:16px 2px 8px}
 .hero{background:linear-gradient(150deg,rgba(45,212,191,.12),rgba(59,130,246,.09)),var(--card);border:1px solid rgba(45,212,191,.25)}
 .hero .lbl{font-size:12.5px;color:var(--dim);font-weight:600}
-.hero .big{font-size:42px;font-weight:800;letter-spacing:-.5px;margin:2px 0 2px;color:var(--acc1)}
+.hero .big{font-size:46px;font-weight:800;letter-spacing:-.5px;margin:2px 0 2px;color:var(--acc1)}
 .hero .cur{font-size:26px}
 .hero .row{display:flex;justify-content:space-between;align-items:flex-end}
 .hero .meta{font-size:12px;color:var(--dim)}
@@ -64,7 +64,7 @@ h2.sec{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:upperc
 .jar .nm{font-weight:700;font-size:14px}
 .jar .ds{font-size:11.5px;color:var(--dim)}
 .jar .amt{margin-left:auto;text-align:right}
-.jar .amt b{font-size:16.5px}
+.jar .amt b{font-size:19px}
 .jar .bar{height:5px;border-radius:3px;background:rgba(255,255,255,.08);margin-top:6px;overflow:hidden}
 .jar .bar i{display:block;height:100%;border-radius:3px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
 .rowitem{display:flex;align-items:center;gap:11px;padding:11px 2px;border-bottom:1px solid rgba(255,255,255,.05)}
@@ -75,7 +75,7 @@ h2.sec{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:upperc
 .v.in{color:var(--good)} .v.out{color:var(--bad)}
 nav.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;z-index:40;
   display:flex;background:rgba(13,18,30,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
-nav.tabs button{flex:1;background:none;border:none;color:var(--dim2);display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 0;font-size:11.5px;font-weight:600;cursor:pointer;border-radius:12px}
+nav.tabs button{flex:1;background:none;border:none;color:var(--dim2);display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 0;font-size:13px;font-weight:600;cursor:pointer;border-radius:12px}
 nav.tabs button.on{color:var(--acc1)}
 nav.tabs svg{width:21px;height:21px}
 .sheet{position:fixed;inset:0;z-index:60;display:none}
@@ -87,7 +87,7 @@ nav.tabs svg{width:21px;height:21px}
 @keyframes slideUp{from{transform:translate(-50%,40px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
 .sheet .grab{width:40px;height:4px;border-radius:2px;background:rgba(255,255,255,.18);margin:2px auto 12px}
 .sheet h3{font-size:17px;font-weight:800;margin-bottom:12px}
-label.fl{display:block;font-size:11.5px;font-weight:700;color:var(--dim);letter-spacing:.6px;text-transform:uppercase;margin:12px 0 5px}
+label.fl{display:block;font-size:12.5px;font-weight:700;color:var(--dim);letter-spacing:.6px;text-transform:uppercase;margin:12px 0 5px}
 input.f,select.f{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:13px;font-size:17px;outline:none;font-family:inherit}
 input.f:focus,select.f:focus{border-color:var(--acc1)}
 select.f{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238b93a7' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
@@ -95,12 +95,12 @@ select.f{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='
 .seg button{flex:1;border:none;background:none;color:var(--dim);padding:13px 4px;border-radius:9px;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit}
 .seg button.on{background:var(--grad);color:#06131a}
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
-.srcgrid button{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--txt);border-radius:11px;padding:10px 4px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit}
+.srcgrid button{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--txt);border-radius:11px;padding:12px 4px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
 .srcgrid button.on{border-color:var(--acc1);background:rgba(45,212,191,.12);color:var(--acc1)}
 .kpi{display:flex;gap:9px;margin-bottom:12px}
 .kpi .k{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
 .kpi .k .n{font-size:11px;color:var(--dim);font-weight:600}
-.kpi .k .v{font-size:16.5px;font-weight:800;margin-top:2px}
+.kpi .k .v{font-size:18px;font-weight:800;margin-top:2px}
 .slider{width:100%;appearance:none;height:9px;border-radius:3px;background:rgba(255,255,255,.1);outline:none}
 .slider::-webkit-slider-thumb{appearance:none;width:26px;height:26px;border-radius:50%;background:var(--grad);cursor:pointer;border:3px solid #0b0f1a}
 input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
@@ -171,7 +171,8 @@ html[dir="rtl"] .expl,html[dir="rtl"] p,html[dir="rtl"] .jar .ds{line-height:2}
 var DAY=86400000, WEEK=7*DAY;
 function startOfDay(d){var x=new Date(d);x.setHours(0,0,0,0);return x;}
 function addDays(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x;}
-function iso(d){return startOfDay(d).toISOString().slice(0,10);}
+function iso(d){var x=startOfDay(d),m=x.getMonth()+1,dd=x.getDate();
+  return x.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(dd<10?"0":"")+dd;}
 function daysInMonth(y,m){return new Date(y,m+1,0).getDate();}
 function nextPaydayOf(cycle,dow,dom,now){
   var d=startOfDay(now);
@@ -278,7 +279,7 @@ en:{
  reinvest:"Reinvest", fun:"Fun", jarEm:"For the weeks work disappears", jarRe:"Back into your hustle",
  jarFun:"Guilt-free spending", total:"Total money", weeklySalary:"Your weekly salary",
  salaryMathTitle:"How Hisaab picks your salary",
- salaryMath:"Your last 8 paydays added and averaged. You keep {p}% as salary. Empty weeks pull the average down on purpose, so one slow week cannot cut your pay.",
+ salaryMath:"We add your last 8 paydays and divide by 8. You keep {p}% of that average as your salary. Slow weeks count too, so one bad week cannot cut your pay.",
  nextPayday:"Next payday", lastPaydays:"Payday history", noData:"No payday history yet",
  addPayment:"Add payment", addSpend:"Add expense", amount:"Amount", source:"Where it came from",
  note:"Note (optional)", date:"Date", save:"Save", cancel:"Cancel", delete:"Delete",
@@ -289,7 +290,7 @@ en:{
  earned:"Total earned", avgWeek:"Average week", worstWeek:"Worst week",
  payments:"Payments", spending:"Spending", weeksChart:"Last 8 weeks of income", paydayDay:"Payday day",
  safety:"Your salary %", safetyHelp:"How much of your average money becomes your salary. 80 is a good start.",
- sweepTitle:"After payday, leftover splits", sweepHelp:"What is left after your salary is paid gets divided. The Vault keeps the rest for future paydays.",
+ sweepTitle:"After payday, leftover splits", sweepHelp:"After your salary is paid, what is left is split into these jars. The Vault keeps the rest safe for future paydays.",
  settings:"Settings", language:"Language", currency:"Currency",
  lessons:"60-second money lessons", data:"Your data", exportD:"Export backup (.json)",
  importD:"Import backup", startFresh:"Clear everything, start fresh", loadDemo:"Load demo data",
@@ -386,7 +387,7 @@ function dstr(isoStr){var d=new Date(isoStr+"T00:00:00");
 function amtOK(a){a=Number(a);return isFinite(a)&&a>0&&a<=999999999;}
 /* ============ STATE ============ */
 function freshState(){return {
-  v:1, lang:(navigator.language||"en").slice(0,2)==="ur"?"ur":"en", onboarded:false, demo:false,
+  v:2, lang:(navigator.language||"en").slice(0,2)==="ur"?"ur":"en", onboarded:false, demo:false,
   currency:"PKR", paydayDow:5, paydayDom:1, payCycle:"week", safetyPct:80,
   sweep:{emergency:25,reinvest:15,fun:10},
   vault:0, spend:0, emergency:0, reinvest:0, fun:0,
@@ -395,7 +396,19 @@ function freshState(){return {
 };}
 var S=null;
 function load(){try{S=JSON.parse(localStorage.getItem("hisaab_v1"))||null;}catch(e){S=null;}
+  if(S&&S.v===1){migrateV1(S);save();}
   if(!S||!S.v){S=null;}}
+function migrateV1(st){
+  if(new Date().getTimezoneOffset()<0){
+    function sh(s){var d=new Date(s+"T00:00:00");return (s&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(d.getTime()))?iso(addDays(d,1)):s;}
+    (st.payments||[]).forEach(function(p){p.date=sh(p.date);});
+    (st.expenses||[]).forEach(function(p){p.date=sh(p.date);});
+    (st.salaries||[]).forEach(function(p){p.date=sh(p.date);});
+    if(st.startDate)st.startDate=sh(st.startDate);
+    if(st.lastCelebrated)st.lastCelebrated=sh(st.lastCelebrated);
+  }
+  st.v=2;
+}
 function save(){try{localStorage.setItem("hisaab_v1",JSON.stringify(S));}catch(e){}}
 /* ============ DEMO DATA ============ */
 function seedDemo(){
@@ -439,12 +452,16 @@ function seedDemo(){
   save();
 }
 function stateTotal(st){return st.vault+st.spend+st.emergency+st.reinvest+st.fun;}
+function drawFromPools(amount){
+  var order=["vault","spend","emergency","reinvest","fun"],i;
+  for(i=0;i<order.length&&amount>0;i++){var take=Math.min(S[order[i]],amount);S[order[i]]-=take;amount-=take;}
+}
 </script>
 <script>
 /* ============ EXTRA I18N + ICONS ============ */
 Object.assign(I18N.en,{moveMoney:"Move money",from:"From",to:"To",recent:"Recent activity",
  spendOnly:"Only {x} in your Spend jar. Move from Fun jar first.",salaryPaid:"Paid",asked:"asked",
- waiting:"waiting for payday",notEnough:"Add payments for two weeks with income first. Hisaab protects you with history.",
+ waiting:"waiting for payday",notEnough:"Add the money you earned in two different weeks first. Hisaab needs a little history before it can set a safe salary.",
  income:"Income",expense:"Expense",clear:"Clear",apply:"Apply",aboutT:"About",transfer:"Moved",
  noPaydays:"Paydays appear here every week, automatically.",
  emptyList:"Nothing here yet.",basedOn:"based on your last 8 weeks",youHave:"You have",
@@ -556,8 +573,10 @@ function rowEvent(e){
 }
 function countUp(id,target){
   var el=document.getElementById(id);if(!el)return;
+  window.__cu=window.__cu||{};if(window.__cu[id])clearInterval(window.__cu[id]);
   var steps=18,i=0;
   var iv=setInterval(function(){i++;el.textContent=fmt(Math.round(target*i/steps));if(i>=steps)clearInterval(iv);},16);
+  window.__cu[id]=iv;
 }
 </script>
 <script>
@@ -573,7 +592,7 @@ function renderJars(){
       +'<div class="bar"><i style="width:'+pct+"%;background:"+j.c+'"></i></div></div>'
       +'<div class="amt bigmoney"><b>'+fmt(v)+"</b></div></div>";
   });
-  h+='<div class="card tight" style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:700;font-size:14px">'+t("total")+'</span><span style="font-size:17px;font-weight:800" class="bigmoney">'+fmt(tot)+"</span></div>";
+  h+='<div class="card tight" style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:700;font-size:14px">'+t("total")+'</span><span style="font-size:19px;font-weight:800" class="bigmoney">'+fmt(tot)+"</span></div>";
   h+='<button class="btn ghost" onclick="openMove()">'+t("moveMoney")+"</button>";
   document.getElementById("v-jars").innerHTML=h;
 }
@@ -596,7 +615,7 @@ function renderMoney(){
     ps.forEach(function(o){
       var p=o.p;
       h+='<div class="rowitem"><div style="flex:1"><div class="t1">'+esc(p.src)+(p.note?" · "+esc(p.note):"")+'</div><div class="t2">'+dstr(p.date)+'</div></div><div class="v in bigmoney">+'+fmt(p.amount)
-       +'<button class="btn small ghost" style="padding:4px 8px;margin-left:8px;color:var(--dim2)" onclick="delPay('+o.i+',this)" aria-label="delete">'+IC.trash+"</button></div></div>";
+       +'<button class="btn small ghost" style="padding:7px 10px;margin-left:8px;color:var(--dim2)" onclick="delPay('+o.i+',this)" aria-label="delete">'+IC.trash+"</button></div></div>";
     });
     h+="</div>";
   }
@@ -607,8 +626,8 @@ function renderMoney(){
     var xs=S.expenses.map(function(e,i){return {e:e,i:i};}).sort(function(a,b){return a.e.date<b.e.date?1:-1;}).slice(0,20);
     xs.forEach(function(o){
       var e=o.e;
-      h+='<div class="rowitem"><div style="flex:1"><div class="t1">'+(esc(e.note)||t("spend"))+'</div><div class="t2">'+dstr(e.date)+'</div></div><div class="v out bigmoney">-'+fmt(e.amount)
-       +'<button class="btn small ghost" style="padding:4px 8px;margin-left:8px;color:var(--dim2)" onclick="delExp('+o.i+',this)" aria-label="delete">'+IC.trash+'</button></div></div>';
+      h+='<div class="rowitem"><div style="flex:1"><div class="t1">'+(esc(e.note)||t("expense"))+'</div><div class="t2">'+dstr(e.date)+'</div></div><div class="v out bigmoney">-'+fmt(e.amount)
+       +'<button class="btn small ghost" style="padding:7px 10px;margin-left:8px;color:var(--dim2)" onclick="delExp('+o.i+',this)" aria-label="delete">'+IC.trash+'</button></div></div>';
     });
     h+="</div>";
   }
@@ -619,7 +638,7 @@ function renderSalary(){
   var now=new Date(),sug=salarySug(now),nxt=nextPaydayOf(S.payCycle||"week",S.paydayDow,S.paydayDom||1,now);
   var h="";
   if(S.demo)h+='<div class="banner">'+t("demoBanner")+"</div>";
-  h+='<div class="card hero" style="text-align:center"><div class="lbl">'+(S.payCycle==="month"?t("monthSalary"):t("weeklySalary"))+'</div><div style="font-size:40px;font-weight:800;color:var(--acc1)" class="bigmoney" id="salBig">'+fmt(sug.salary)+'</div><div class="meta" style="margin-top:4px">'+(S.payCycle=="month"?t("basedOnM"):t("basedOn"))+"</div></div>";
+  h+='<div class="card hero" style="text-align:center"><div class="lbl">'+(S.payCycle==="month"?t("monthSalary"):t("weeklySalary"))+'</div><div style="font-size:44px;font-weight:800;color:var(--acc1)" class="bigmoney" id="salBig">'+fmt(sug.salary)+'</div><div class="meta" style="margin-top:4px">'+(S.payCycle=="month"?t("basedOnM"):t("basedOn"))+"</div></div>";
   h+='<div class="card tight"><b style="font-size:14px">'+t("salaryMathTitle")+'</b><div class="expl" style="margin-top:7px" id="salMath">'+(S.payCycle=="month"?t("salaryMathM",{p:S.safetyPct}):t("salaryMath",{p:S.safetyPct}))+"</div>";
   h+='<div style="margin-top:10px"><div class="statline"><span>'+(S.payCycle=="month"?t("avgMonth"):t("avgWeek"))+"</span><b>"+fmt(sug.avg)+"</b></div>";
   h+='<div class="statline"><span>'+(S.payCycle=="month"?t("worstMonth"):t("worstWeek"))+"</span><b>"+fmt(sug.worst)+"</b></div>";
@@ -708,15 +727,15 @@ function saveIncome(){
   var src=document.querySelector("#f_src button.on").dataset.s;
   var note=document.getElementById("f_note").value.trim();
   var d=document.getElementById("f_date").value||iso(new Date());
-  var cl=false;
+  var cl=false,old2=false;
   if(d>iso(new Date())){d=iso(new Date());cl=true;}
   var minD=iso(addDays(new Date(),-60));
-  if(d<minD){d=minD;cl=true;}
+  if(d<minD){d=minD;old2=true;}
   var fr=demoOff();
   S.payments.push({date:d,amount:Math.round(a),src:src,note:note});
   S.vault+=Math.round(a);
   if(!S.startDate)S.startDate=iso(startOfDay(new Date()));
-  save();closeSheet();toast(t(cl?"futureDate":fr?"freshStart":"logged"));renderAll();
+  save();closeSheet();toast(t(old2?"oldDate":cl?"futureDate":fr?"freshStart":"logged"));renderAll();
 }
 function openExpense(){
   var h="<h3>"+t("addSpend")+"</h3>";
@@ -736,9 +755,9 @@ function openExpense(){
   });
 }
 function saveExpense(){
-  if(S.demo){demoOff();closeSheet();toast(t("freshStart"));renderAll();return;}
   var a=parseFloat(document.getElementById("e_amt").value);
   if(!amtOK(a)){toast(t("enterAmt"));return;}
+  if(S.demo){confirmSheet(t("demoHint"),function(){demoOff();closeSheet();toast(t("freshStart"));renderAll();},t("keepGoing"));return;}
   if(a>S.spend){toast(t("spendOnly",{x:fmt(S.spend)}));return;}
   S.expenses.push({date:iso(new Date()),amount:Math.round(a),note:document.getElementById("e_note").value.trim()});
   S.spend-=Math.round(a);save();closeSheet();toast(t("logged"));renderAll();
@@ -747,7 +766,7 @@ function demoOff(){if(S.demo){var op=S.pin,onm=S.name;S=freshState();if(op)S.pin
 function delPay(i,btn){
   var p=S.payments[i];if(!p)return;
   if(!armBtn(btn))return;
-  S.vault=Math.max(0,S.vault-p.amount);
+  drawFromPools(p.amount);
   S.payments.splice(i,1);save();toast(t("deleted"));renderAll();
 }
 function delExp(i,btn){
@@ -791,17 +810,20 @@ function openMove(){
   h+='<label class="fl">'+t("amount")+"</label><input class='f' id='m_amt' type='number' inputmode='decimal' min='0' max='999999999' placeholder='0'>";
   h+='<div class="btnrow" style="margin-top:16px"><button class="btn small ghost" onclick="closeSheet()">'+t("cancel")+'</button><button class="btn" style="flex:1" onclick="doMove()">'+t("moveMoney")+"</button></div>";
   openSheet(h);
+  document.getElementById("m_to").value="spend";
 }
 function doMove(){
   var a=parseFloat(document.getElementById("m_amt").value);
   var f=document.getElementById("m_from").value,to2=document.getElementById("m_to").value;
-  if(!amtOK(a)||f===to2){closeSheet();return;}
-  if(jarVal(f)<a){toast(t("spendOnly",{x:fmt(jarVal(f))}));return;}
+  if(!amtOK(a)){toast(t("enterAmt"));return;}
+  if(f===to2){closeSheet();return;}
+  if(jarVal(f)<a){toast(t("notEnoughIn",{x:fmt(jarVal(f))}));return;}
   a=Math.round(a);S[f]-=a;S[to2]+=a;save();closeSheet();toast(t("logged"));renderAll();
 }
 /* ============ DATA ============ */
 function exportData(){
-  var b=new Blob([JSON.stringify(S,null,1)],{type:"application/json"});
+  var cp=JSON.parse(JSON.stringify(S));delete cp.pin;
+  var b=new Blob([JSON.stringify(cp,null,1)],{type:"application/json"});
   var u=URL.createObjectURL(b),a2=document.createElement("a");
   a2.href=u;a2.download="hisaab-backup-"+iso(new Date())+".json";a2.click();
   setTimeout(function(){URL.revokeObjectURL(u);},3000);toast(t("exportDone"));
@@ -813,7 +835,8 @@ function importData(inp){
   rd.onload=function(){
     try{
       var j=JSON.parse(rd.result);
-      if(!j||j.v!==1||!Array.isArray(j.payments))throw 0;
+      if(!j||(j.v!==1&&j.v!==2)||!Array.isArray(j.payments))throw 0;
+      var wasV1=(j.v===1);
       function dnum(x){x=Number(x);return isFinite(x)?x:null;}
       function diso(s){return (typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(new Date(s+"T00:00:00").getTime()))?s:null;}
       function dtxt(s,n){return (typeof s==="string")?s.slice(0,n):"";}
@@ -835,6 +858,14 @@ function importData(inp){
       if(typeof j.pin==="string"&&/^[0-9]{1,10}$/.test(j.pin))nw.pin=j.pin;
       if(typeof j.name==="string"&&j.name.trim())nw.name=j.name.trim().slice(0,20);
       var lc=diso(j.lastCelebrated);if(lc)nw.lastCelebrated=lc;
+      if(wasV1&&new Date().getTimezoneOffset()<0){
+        function sh2(s){var d=new Date(s+"T00:00:00");return (s&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(d.getTime()))?iso(addDays(d,1)):s;}
+        nw.payments.forEach(function(p){p.date=sh2(p.date);});
+        nw.expenses.forEach(function(p){p.date=sh2(p.date);});
+        nw.salaries.forEach(function(p){p.date=sh2(p.date);});
+        nw.startDate=sh2(nw.startDate);
+        if(nw.lastCelebrated)nw.lastCelebrated=sh2(nw.lastCelebrated);
+      }
       S=nw;save();closeSheet();toast(t("imported"));renderAll();
     }catch(e){toast(t("badfile"));}
     inp.value="";
@@ -847,9 +878,9 @@ function askFresh(){
 function askDemo(){
   confirmSheet(t("confirmDemo"),function(){seedDemo();closeSheet();renderAll();});
 }
-function confirmSheet(msg,fn){
+function confirmSheet(msg,fn,label){
   window.__cf=fn;
-  openSheet('<h3>'+msg+'</h3><div class="btnrow" style="margin-top:14px"><button class="btn small ghost" onclick="closeSheet()">'+t("cancel")+'</button><button class="btn" style="flex:1;background:linear-gradient(135deg,#f87171,#ef4444)" onclick="__cfRun()">'+t("clear")+"</button></div>");
+  openSheet('<h3>'+msg+'</h3><div class="btnrow" style="margin-top:14px"><button class="btn small ghost" onclick="closeSheet()">'+t("cancel")+'</button><button class="btn" style="flex:1;background:linear-gradient(135deg,#f87171,#ef4444)" onclick="__cfRun()">'+(label||t("clear"))+"</button></div>");
 }
 function __cfRun(){var f=window.__cf;window.__cf=null;if(f)f();}
 /* ============ WELCOME + LOCK ============ */
@@ -961,7 +992,6 @@ function bootApp(){
     if(c){S.payCycle=c.dataset.c;save();renderAll();return;}
     var dm=e.target.closest("button[data-dom]");
     if(dm){S.paydayDom=+dm.dataset.dom;save();renderAll();return;}
-    var sw=e.target.closest("input[data-sw]");
   });
   document.getElementById("v-salary").addEventListener("input",function(e){
     var el=e.target;
@@ -981,9 +1011,9 @@ document.addEventListener("DOMContentLoaded",init);
 </script>
 <script>
 Object.assign(I18N.en,{lockTitle:"App lock",pinAdd:"Add a PIN",pinChange:"Change PIN",pinRemove:"Remove PIN",pinHelp:"The PIN protects this app on your device only. It never shows in a backup.",pinNew:"New 4-digit PIN",pinOld:"Current PIN",pinSet:"PIN saved",pinOff:"PIN removed",pinRemoveAsk:"Remove the PIN? Anyone who opens this app sees everything.",pinWait:"Too many wrong tries. Wait {s}s.",shortWarn:"Heads up: next payday runs short. The vault holds {x}, your salary is {y}. That is the honest number.",
- enterAmt:"Enter an amount first"});
+ enterAmt:"Enter an amount first",notEnoughIn:"That jar only has {x}.",oldDate:"That date is more than 60 days back. Saved at the 60-day mark.",keepGoing:"Yes, continue"});
 Object.assign(I18N.ur,{lockTitle:"ایپ لاک",pinAdd:"پن لگائیں",pinChange:"پن بدلیں",pinRemove:"پن ہٹائیں",pinHelp:"پن صرف اسی ڈیوائس پر ایپ بند کرتا ہے۔ یہ بیک اپ میں نہیں نظر آتا۔",pinNew:"نیا 4 ہندسوں کا پن",pinOld:"موجودہ پن",pinSet:"پن محفوظ",pinOff:"پن ہٹا دیا",pinRemoveAsk:"پن ہٹا دیں؟ ایپ کھولنے والا سب دیکھ سکے گا۔",pinWait:"غلط کوڈ زیادہ بار۔ {s} سیکنڈ انتظار کریں۔",shortWarn:"خبردار: اگلی تنخواہ ادھوری رہ سکتی ہے۔ خزانے میں {x} ہے، تنخواہ {y} ہے۔ یہی سچا عدد ہے۔",
- enterAmt:"پہلے رقم لکھیں"});
+ enterAmt:"پہلے رقم لکھیں",notEnoughIn:"اس ڈبے میں صرف {x} ہے۔",oldDate:"یہ تاریخ 60 دن سے زیادہ پرانی ہے۔ 60 دن پر محفوظ کر دیا گیا۔",keepGoing:"جی، آگے بڑھیں"});
 </script>
 <script>
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
